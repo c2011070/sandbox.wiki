@@ -1,3 +1,3 @@
 yoloo
 
-![b](b.png)
+![b](./b.png)
