@@ -2,6 +2,7 @@ yoloo
 
 ![b](https://github.com/c2011070/sandbox/blob/main/b.png)
 
+```mermaid
 gantt
 	title ChargeMind Work Plan
 	dateFormat YYYY-MM-DD
